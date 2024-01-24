@@ -141,3 +141,14 @@ And the items will duplicate!
 </p>
 
 </details>
+
+
+## Commands
+`/function sul4ur:star_dupe2/config`: Opens the configurations menu. They can look different in each version.
+
+![Screenshot_2024_01_22-1](https://github.com/Sul4urx/nether-star-duplication/assets/143956823/c7ea07ea-5d32-4ad8-acce-d37c15284182)
+
+## Uninstallation
+<details><summary>v2.0 to v2.1.1</summary></details><p>
+
+In v2.2, use `/function star_dupe2:scores/remove`, then you can delete the data pack from your world folder or use `/datapack disable`.
